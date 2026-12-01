@@ -100,13 +100,3 @@ or commercially use the source code, corporate identity,
 brand assets or original visual materials.
 
 ---
-
-## Company
-
-**B-STOX Sp. z o.o.**
-
-Poland · Europe
-
-Technology · Transport & Logistics · Digital Products
-
----
