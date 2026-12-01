@@ -11,18 +11,9 @@
   ![Transport & Logistics](https://img.shields.io/badge/TRANSPORT_%26_LOGISTICS-E32636?style=for-the-badge&logo=truck&logoColor=white)
   ![Digital Products](https://img.shields.io/badge/DIGITAL_PRODUCTS-0A0A0C?style=for-the-badge&logo=codesandbox&logoColor=white)
 
-  <br />
-
   ![Website](https://img.shields.io/badge/Website-Corporate_Hub-E32636?style=flat-square)
   ![Languages](https://img.shields.io/badge/Languages-EN_%7C_PL_%7C_RU-0A0A0C?style=flat-square)
   ![Company](https://img.shields.io/badge/Company-B--STOX_Sp._z_o.o.-E32636?style=flat-square)
-
-  <br />
-
-  **Moving Business Forward.**
-
-  [Overview](#overview) ·
-  [Businesses](#businesses)
 
 </div>
 
